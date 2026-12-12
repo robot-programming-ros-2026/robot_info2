@@ -29,3 +29,11 @@ Install the required ROS 2 tools and bridge:
 ```bash
 sudo apt update
 sudo apt install python3-colcon-common-extensions ros-foxy-ros1-bridge
+
+## ROS bag
+
+The final ROS 2 bag was recorded from `/keyboard_control` during the integrated ROS 1 and ROS 2 test.
+
+The recorded bag is stored in:
+
+`robot_info2.bag/`
