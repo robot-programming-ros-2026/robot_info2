@@ -7,8 +7,8 @@ from the ROS 1 topic `/keyboard_control` through `ros1_bridge`.
 
 ## Team
 
-- Luis Ros
-- Leandro Bernal
+- Luis Ros (`ByRussX`)
+- Leandro Bernal (`leannnbm`)
 - Nicolás Hernández (`nicohsaurbier`)
 
 GitHub organization:
