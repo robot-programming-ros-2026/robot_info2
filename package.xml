@@ -3,9 +3,9 @@
 <package format="3">
   <name>robot_info2</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>ROS 2 listener of the /keyboard_control topic bridged from ROS 1</description>
   <maintainer email="100551078@alumnos.uc3m.es">nicosaurbier</maintainer>
-  <license>TODO: License declaration</license>
+  <license>MIT</license>
 
   <depend>rclpy</depend>
   <depend>std_msgs</depend>

@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='nicosaurbier',
     maintainer_email='100551078@alumnos.uc3m.es',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='ROS 2 listener of the /keyboard_control topic bridged from ROS 1',
+    license='MIT',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
